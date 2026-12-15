@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+appsettings.json
+bin/
+obj/
+publish/
+.vs/
